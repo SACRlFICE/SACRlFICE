@@ -7,6 +7,7 @@
   
   [![Strawpage](https://img.shields.io/badge/Strawpage-2D2D2D)](https://cathedrale.straw.page)
 
+[![Pronouns cc](https://img.shields.io/badge/Pronouns%20cc-2D2D2D )](https://pronouns.cc/@HELLPRIEST)
 
 
 [![Pronouns page](https://img.shields.io/badge/Pronouns%20page-2D2D2D )](https://en.pronouns.page/@Hellpriest)
