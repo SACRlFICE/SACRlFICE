@@ -10,8 +10,10 @@
 [![Pronouns cc](https://img.shields.io/badge/Pronouns%20cc-2D2D2D )](https://pronouns.cc/@HELLPRIEST)
 
 
+[![Atabook](https://img.shields.io/badge/Atabook-2D2D2D)](https://hellpriest.atabook.org/)
 
 
+[![Guestbook](https://img.shields.io/badge/alternate20%Guestbook-2D2D2D)](https://stalkme.lol/hellpriest)
 
 
 
@@ -28,6 +30,3 @@
 ![★](https://komarev.com/ghpvc/?username=SACRlFICE&color=grey&style=flat&label=profile%20views&base=48200&abbreviated=true)   
 
 
-[![Guestbook](https://img.shields.io/badge/Guestbook-2D2D2D)](https://stalkme.lol/hellpriest)
-
-[![Atabook](https://img.shields.io/badge/Atabook-2D2D2D)](https://hellpriest.atabook.org/)
