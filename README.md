@@ -26,4 +26,4 @@
 ![★](https://komarev.com/ghpvc/?username=SACRlFICE&color=grey&style=flat&label=profile%20views&base=48200&abbreviated=true)   
 
 
-[![Now playing](https://img.shields.io/badge/now%20playing-2D2D2D)](https://github.com/SACRlFICE/SACRlFICE/raw/refs/heads/main/Castlevania_Survivors_Theme_Music.ogg.ogx)
+
