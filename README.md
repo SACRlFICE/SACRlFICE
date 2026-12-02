@@ -13,7 +13,7 @@
 [![Atabook](https://img.shields.io/badge/Atabook-2D2D2D)](https://hellpriest.atabook.org/)
 
 
-[![Guestbook](https://img.shields.io/badge/alternate20%Guestbook-2D2D2D)](https://stalkme.lol/hellpriest)
+[![alternate Guestbook](https://img.shields.io/badge/alternate20%Guestbook-2D2D2D)](https://stalkme.lol/hellpriest)
 
 
 
