@@ -8,15 +8,18 @@
   [![Strawpage](https://img.shields.io/badge/Strawpage-2D2D2D)](https://cathedrale.straw.page)
   [![Pronouns cc](https://img.shields.io/badge/Pronouns%20cc-2D2D2D )](https://pronouns.cc/@HELLPRIEST)
 
-
 [![Atabook](https://img.shields.io/badge/Atabook-2D2D2D)](https://hellpriest.atabook.org/)
+[![Art gallery](https://img.shields.io/badge/Art%20gallery-2D2D2D)](https://artplusmessages.straw.page)
+
+
+
 
 
 [![alternate Guestbook](https://img.shields.io/badge/other%20Guestbook-2D2D2D)](https://stalkme.lol/hellpriest)
 
 
 
-[![Art gallery](https://img.shields.io/badge/Art%20gallery-2D2D2D)](https://artplusmessages.straw.page)
+
 
 
 
