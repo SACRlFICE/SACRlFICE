@@ -25,4 +25,5 @@
 
 ![★](https://komarev.com/ghpvc/?username=SACRlFICE&color=grey&style=flat&label=profile%20views&base=48200&abbreviated=true)   
 
+[![Now Playing](https://shields.io)](https://youtu.be/pm0F2BTDLGY?is=OAu_lAxEoVAVEmaN)
 
