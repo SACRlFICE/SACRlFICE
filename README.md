@@ -27,4 +27,4 @@
 
 [![Now Playing](https://shields.io)](https://youtu.be/pm0F2BTDLGY?is=OAu_lAxEoVAVEmaN)
 
-![★](https://github.com/SACRlFICE/SACRlFICE/blob/002cc183cffadfe5ab35c6f440d96248b79ca632/Dead%20by%20Daylight%20Castlevania%20Survivor%20Menu%20Theme.m4a)
+[![Now Playing](https://shields.io)](https://github.com/SACRlFICE/SACRlFICE/blob/002cc183cffadfe5ab35c6f440d96248b79ca632/Dead%20by%20Daylight%20Castlevania%20Survivor%20Menu%20Theme.m4a)
